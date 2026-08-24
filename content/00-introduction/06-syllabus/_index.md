@@ -1,5 +1,5 @@
 ---
-title: "Spring 2024 Syllabus"
+title: "Fall 2026 Syllabus"
 weight: 60
 pre: "6. "
 ---
