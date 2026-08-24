@@ -4,22 +4,19 @@ weight: 60
 pre: "6. "
 ---
 
-## CC 310 - Data Structures & Algorithms I - Fall 2024
+## CC 310 - Data Structures & Algorithms I - Fall 2026
 
 [Previous Versions]({{% relref "./old" %}})
 
 ### Instructor Contact Information
 
-* **Instructor:** Russell Feldhausen (russfeld AT ksu DOT edu)<br> _I use **he/him** pronouns. Feel free to share your own pronouns with me, and I'll do my best to use them!_
-* **Office:** DUE 2213, but I mostly work remotely from Kansas City, MO
-* **Phone:** (785) 292-3121 (Call/Text)
-* **Website:** https://russfeld.me
-* **Virtual Office Hours:** By appointment via [Zoom](https://ksu.zoom.us/). Schedule a meeting at [https://calendly.com/russfeld](https://calendly.com/russfeld)
+* **Instructor:** Friday James(fejames AT ksu DOT edu)<br> _I use **he/him** pronouns. Feel free to share your own pronouns with me, and I'll do my best to use them!_
+* **Office:** DUE 2163
+* **Phone:** (785) 317-5351 (Call/Text)
 
 #### Preferred Methods of Communication:
 
 * **Email**: Students should email cc310-help ([cc310-help@KSUemailProd.onmicrosoft.com](mailto:cc310-help@KSUemailProd.onmicrosoft.com)). We will try to respond within one business day. 
-* **Ed Discussion**: For short questions and discussions of course content and assignments, Ed Discussion is preferred since questions can be asked once and answered for all students. Students are encouraged to post questions there and use that space for discussion, and the instructor will strive to answer questions there as well.
 * **Phone/Text:** _Emergencies only!_ We will do our best to respond as quickly as we can.
 
 ### Prerequisites
