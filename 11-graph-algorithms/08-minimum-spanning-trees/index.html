@@ -1587,17 +1587,17 @@ Minimum Spanning Trees (MST) A minimum spanning tree is a spanning tree that has
     <link href="/cc310/11-graph-algorithms/08-minimum-spanning-trees/index.print.html" rel="alternate" type="text/html" title="Minimum Spanning Trees :: CC 310 Textbook">
     <link href="/cc310/11-graph-algorithms/08-minimum-spanning-trees/tele.html" rel="alternate" type="text/html" title="Minimum Spanning Trees :: CC 310 Textbook">
     <link href="/cc310/11-graph-algorithms/08-minimum-spanning-trees/embed.html" rel="alternate" type="text/html" title="Minimum Spanning Trees :: CC 310 Textbook">
-    <link href="/cc310/css/fontawesome-all.min.css?1737134919" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/fontawesome-all.min.css?1737134919" rel="stylesheet"></noscript>
-    <link href="/cc310/css/nucleus.css?1737134919" rel="stylesheet">
-    <link href="/cc310/css/auto-complete.css?1737134919" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/auto-complete.css?1737134919" rel="stylesheet"></noscript>
-    <link href="/cc310/css/perfect-scrollbar.min.css?1737134919" rel="stylesheet">
-    <link href="/cc310/css/fonts.css?1737134919" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/fonts.css?1737134919" rel="stylesheet"></noscript>
-    <link href="/cc310/css/theme.css?1737134919" rel="stylesheet">
-    <link href="/cc310/css/theme-auto.css?1737134919" rel="stylesheet" id="R-variant-style">
-    <link href="/cc310/css/chroma-auto.css?1737134919" rel="stylesheet" id="R-variant-chroma-style">
-    <link href="/cc310/css/variant.css?1737134919" rel="stylesheet">
-    <link href="/cc310/css/print.css?1737134919" rel="stylesheet" media="print">
-    <script src="/cc310/js/variant.js?1737134919"></script>
+    <link href="/cc310/css/fontawesome-all.min.css?1787554064" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/fontawesome-all.min.css?1787554064" rel="stylesheet"></noscript>
+    <link href="/cc310/css/nucleus.css?1787554064" rel="stylesheet">
+    <link href="/cc310/css/auto-complete.css?1787554064" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/auto-complete.css?1787554064" rel="stylesheet"></noscript>
+    <link href="/cc310/css/perfect-scrollbar.min.css?1787554064" rel="stylesheet">
+    <link href="/cc310/css/fonts.css?1787554064" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/fonts.css?1787554064" rel="stylesheet"></noscript>
+    <link href="/cc310/css/theme.css?1787554064" rel="stylesheet">
+    <link href="/cc310/css/theme-auto.css?1787554064" rel="stylesheet" id="R-variant-style">
+    <link href="/cc310/css/chroma-auto.css?1787554064" rel="stylesheet" id="R-variant-chroma-style">
+    <link href="/cc310/css/variant.css?1787554064" rel="stylesheet">
+    <link href="/cc310/css/print.css?1787554064" rel="stylesheet" media="print">
+    <script src="/cc310/js/variant.js?1787554064"></script>
     <script>
       window.relearn = window.relearn || {};
       window.relearn.relBasePath='..\/..';
@@ -1617,7 +1617,7 @@ Minimum Spanning Trees (MST) A minimum spanning tree is a spanning tree that has
       window.T_N_results_found = `{1} results found for "{0}"`;
     </script>
     
-    <link href="/cc310/css/custom.css?1737134919" rel="stylesheet">
+    <link href="/cc310/css/custom.css?1787554064" rel="stylesheet">
   </head>
   <body class="mobile-support html disableInlineCopyToClipboard" data-url="/cc310/11-graph-algorithms/08-minimum-spanning-trees/">
     <div id="R-body" class="default-animation">
@@ -1690,18 +1690,18 @@ Minimum Spanning Trees (MST) A minimum spanning tree is a spanning tree that has
 
 <p>Now that we have an understanding of general spanning trees, we will introduce the concept of minimum spanning trees. First let&rsquo;s introduce the concept of the cost of a tree.</p>
 <p>The <strong>cost</strong> that is associated with a tree, is the sum of its edges weights. Let&rsquo;s look at this spanning tree which is from the previous page. The cost associated with this spanning tree is: <code>2+6+10+14=32</code>.</p>
-<p><a href="#R-image-8a260daf8b5a7b77a83e8e4101f3f9d1" class="lightbox-link"><img alt="Graph" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/16/315_9_cost.svg" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-8a260daf8b5a7b77a83e8e4101f3f9d1"><img alt="Graph" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/16/315_9_cost.svg"></a></p>
+<p><a href="#R-image-3b68d2568fe800562de1f3c826abd250" class="lightbox-link"><img alt="Graph" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/16/315_9_cost.svg" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-3b68d2568fe800562de1f3c826abd250"><img alt="Graph" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/16/315_9_cost.svg"></a></p>
 <h3 id="minimum-spanning-trees-mst">Minimum Spanning Trees (MST)</h3>
 <p>A <strong>minimum spanning tree</strong> is a spanning tree that has the smallest cost. Recall the graph from the previous page.</p>
-<p><a href="#R-image-019089a5523d38ca5da5479fc88db684" class="lightbox-link"><img alt="Graph" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/16/315_9_tree1.svg" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-019089a5523d38ca5da5479fc88db684"><img alt="Graph" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/16/315_9_tree1.svg"></a></p>
+<p><a href="#R-image-f8db6ba31801a3630bf3ba7bcc1ed120" class="lightbox-link"><img alt="Graph" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/16/315_9_tree1.svg" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-f8db6ba31801a3630bf3ba7bcc1ed120"><img alt="Graph" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/16/315_9_tree1.svg"></a></p>
 <p>Below on the left is a minimum spanning tree for the graph above. On the right is an example of a spanning tree, though it does not have the minimum cost.</p>
-<p><a href="#R-image-8a22705a4aecf45c8f8cc070afd58e2a" class="lightbox-link"><img alt="Minimum Spanning Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/16/315_9_tree1MST.svg" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-8a22705a4aecf45c8f8cc070afd58e2a"><img alt="Minimum Spanning Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/16/315_9_tree1MST.svg"></a></p>
+<p><a href="#R-image-35b937d176df1978ed1d692da9897d0c" class="lightbox-link"><img alt="Minimum Spanning Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/16/315_9_tree1MST.svg" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-35b937d176df1978ed1d692da9897d0c"><img alt="Minimum Spanning Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/16/315_9_tree1MST.svg"></a></p>
 <p>In this small example, it is rather straightforward to find the minimum spanning tree. We can use a bit of trial and error to determine if we have the minimum spanning tree or not. However, once the graphs start to get more nodes and more edges it quickly becomes more complicated.</p>
-<p><a href="#R-image-ec30b167dbe7981f51694d7edd112249" class="lightbox-link"><img alt="Graph" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/16/315_9lrgTree.svg" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-ec30b167dbe7981f51694d7edd112249"><img alt="Graph" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/16/315_9lrgTree.svg"></a></p>
+<p><a href="#R-image-dbecc1ea2684291723e85cbf40739b6e" class="lightbox-link"><img alt="Graph" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/16/315_9lrgTree.svg" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-dbecc1ea2684291723e85cbf40739b6e"><img alt="Graph" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/16/315_9lrgTree.svg"></a></p>
 <p>There are two algorithms that we will introduce to give us a methodical way of finding the minimum spanning tree. The first that we will look at is Kruskal&rsquo;s algorithm and then we will look at Prim&rsquo;s algorithm.</p>
 
             <footer class="footline">
@@ -1746,12 +1746,12 @@ Minimum Spanning Trees (MST) A minimum spanning tree is a spanning tree that has
         <script>
           var contentLangs=['en'];
         </script>
-        <script src="/cc310/js/auto-complete.js?1737134919" defer></script>
-        <script src="/cc310/js/lunr/lunr.min.js?1737134919" defer></script>
-        <script src="/cc310/js/lunr/lunr.stemmer.support.min.js?1737134919" defer></script>
-        <script src="/cc310/js/lunr/lunr.multi.min.js?1737134919" defer></script>
-        <script src="/cc310/js/lunr/lunr.en.min.js?1737134919" defer></script>
-        <script src="/cc310/js/search.js?1737134919" defer></script>
+        <script src="/cc310/js/auto-complete.js?1787554064" defer></script>
+        <script src="/cc310/js/lunr/lunr.min.js?1787554064" defer></script>
+        <script src="/cc310/js/lunr/lunr.stemmer.support.min.js?1787554064" defer></script>
+        <script src="/cc310/js/lunr/lunr.multi.min.js?1787554064" defer></script>
+        <script src="/cc310/js/lunr/lunr.en.min.js?1787554064" defer></script>
+        <script src="/cc310/js/search.js?1787554064" defer></script>
       </div>
       <div id="R-homelinks" class="default-animation">
         <hr class="padding">
@@ -1764,7 +1764,7 @@ Minimum Spanning Trees (MST) A minimum spanning tree is a spanning tree that has
           <li data-nav-id="/cc310/00-introduction/02-navigating-canvas-codio/" class=""><a class="padding" href="/cc310/00-introduction/02-navigating-canvas-codio/">2. Navigating Canvas &amp; Codio</a></li>
           <li data-nav-id="/cc310/00-introduction/03-where-to-find-help/" class=""><a class="padding" href="/cc310/00-introduction/03-where-to-find-help/">3. Where to Find Help</a></li>
           <li data-nav-id="/cc310/00-introduction/05-how-to-learn-programming/" class=""><a class="padding" href="/cc310/00-introduction/05-how-to-learn-programming/">5. How to Learn Programming</a></li>
-          <li data-nav-id="/cc310/00-introduction/06-syllabus/" class=""><a class="padding" href="/cc310/00-introduction/06-syllabus/">6. Spring 2024 Syllabus</a></li>
+          <li data-nav-id="/cc310/00-introduction/06-syllabus/" class=""><a class="padding" href="/cc310/00-introduction/06-syllabus/">6. Fall 2026 Syllabus</a></li>
           <li data-nav-id="/cc310/00-introduction/07-plagiarism/" class=""><a class="padding" href="/cc310/00-introduction/07-plagiarism/">7. Plagiarism Policy</a></li></ul></li>
           <li data-nav-id="/cc310/01-review/" class=""><input type="checkbox" id="R-section-47267a69606b02bb5426fb4aee8732e8" aria-controls="R-subsections-47267a69606b02bb5426fb4aee8732e8"><label for="R-section-47267a69606b02bb5426fb4aee8732e8"><i class="fa-fw fas fa-chevron-down"></i><i class="fa-fw fas fa-chevron-right"></i><span class="a11y-only">Submenu Python Review</span></label><a class="padding" href="/cc310/01-review/"><b>1.  </b>Python Review</a><ul id="R-subsections-47267a69606b02bb5426fb4aee8732e8" class="morespace collapsible-menu">
           <li data-nav-id="/cc310/01-review/01-overview/" class=""><a class="padding" href="/cc310/01-review/01-overview/">1. Programming Overview</a></li>
@@ -2015,8 +2015,8 @@ Minimum Spanning Trees (MST) A minimum spanning tree is a spanning tree that has
         </div>
       </div>
     </aside>
-    <script src="/cc310/js/clipboard.min.js?1737134919" defer></script>
-    <script src="/cc310/js/perfect-scrollbar.min.js?1737134919" defer></script>
-    <script src="/cc310/js/theme.js?1737134919" defer></script>
+    <script src="/cc310/js/clipboard.min.js?1787554064" defer></script>
+    <script src="/cc310/js/perfect-scrollbar.min.js?1787554064" defer></script>
+    <script src="/cc310/js/theme.js?1787554064" defer></script>
   </body>
 </html>

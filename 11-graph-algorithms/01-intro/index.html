@@ -1583,17 +1583,17 @@ Motivation As we have discussed previously, graphs can have many applications. B
     <link href="/cc310/11-graph-algorithms/01-intro/index.print.html" rel="alternate" type="text/html" title="Introduction :: CC 310 Textbook">
     <link href="/cc310/11-graph-algorithms/01-intro/tele.html" rel="alternate" type="text/html" title="Introduction :: CC 310 Textbook">
     <link href="/cc310/11-graph-algorithms/01-intro/embed.html" rel="alternate" type="text/html" title="Introduction :: CC 310 Textbook">
-    <link href="/cc310/css/fontawesome-all.min.css?1737134918" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/fontawesome-all.min.css?1737134918" rel="stylesheet"></noscript>
-    <link href="/cc310/css/nucleus.css?1737134918" rel="stylesheet">
-    <link href="/cc310/css/auto-complete.css?1737134918" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/auto-complete.css?1737134918" rel="stylesheet"></noscript>
-    <link href="/cc310/css/perfect-scrollbar.min.css?1737134918" rel="stylesheet">
-    <link href="/cc310/css/fonts.css?1737134918" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/fonts.css?1737134918" rel="stylesheet"></noscript>
-    <link href="/cc310/css/theme.css?1737134918" rel="stylesheet">
-    <link href="/cc310/css/theme-auto.css?1737134918" rel="stylesheet" id="R-variant-style">
-    <link href="/cc310/css/chroma-auto.css?1737134918" rel="stylesheet" id="R-variant-chroma-style">
-    <link href="/cc310/css/variant.css?1737134918" rel="stylesheet">
-    <link href="/cc310/css/print.css?1737134918" rel="stylesheet" media="print">
-    <script src="/cc310/js/variant.js?1737134918"></script>
+    <link href="/cc310/css/fontawesome-all.min.css?1787554064" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/fontawesome-all.min.css?1787554064" rel="stylesheet"></noscript>
+    <link href="/cc310/css/nucleus.css?1787554064" rel="stylesheet">
+    <link href="/cc310/css/auto-complete.css?1787554064" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/auto-complete.css?1787554064" rel="stylesheet"></noscript>
+    <link href="/cc310/css/perfect-scrollbar.min.css?1787554064" rel="stylesheet">
+    <link href="/cc310/css/fonts.css?1787554064" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/fonts.css?1787554064" rel="stylesheet"></noscript>
+    <link href="/cc310/css/theme.css?1787554064" rel="stylesheet">
+    <link href="/cc310/css/theme-auto.css?1787554064" rel="stylesheet" id="R-variant-style">
+    <link href="/cc310/css/chroma-auto.css?1787554064" rel="stylesheet" id="R-variant-chroma-style">
+    <link href="/cc310/css/variant.css?1787554064" rel="stylesheet">
+    <link href="/cc310/css/print.css?1787554064" rel="stylesheet" media="print">
+    <script src="/cc310/js/variant.js?1787554064"></script>
     <script>
       window.relearn = window.relearn || {};
       window.relearn.relBasePath='..\/..';
@@ -1613,7 +1613,7 @@ Motivation As we have discussed previously, graphs can have many applications. B
       window.T_N_results_found = `{1} results found for "{0}"`;
     </script>
     
-    <link href="/cc310/css/custom.css?1737134918" rel="stylesheet">
+    <link href="/cc310/css/custom.css?1787554064" rel="stylesheet">
   </head>
   <body class="mobile-support html disableInlineCopyToClipboard" data-url="/cc310/11-graph-algorithms/01-intro/">
     <div id="R-body" class="default-animation">
@@ -1685,17 +1685,17 @@ Motivation As we have discussed previously, graphs can have many applications. B
 <h2 id="motivation">Motivation</h2>
 <p>As we have discussed previously, graphs can have many applications. Based on that, there are many things that we may want to infer from graphs. For example, if we have a graph that depicts a railroad or electrical network, we could determine what maximum flow of the network. The standard approach for this task is the <a href="https://www.geeksforgeeks.org/ford-fulkerson-algorithm-for-maximum-flow-problem/" rel="external" target="_blank">Ford-Fulkerson Algorithm</a>. In short, given a graph with edge weights that represent capacities the algorithm will determine the maximum flow throughout the graph.</p>
 <p>From the matrix graph module, we used the following distribution network as an example.</p>
-<p><a href="#R-image-88c6c2274afaac211c0bfd3c51f49473" class="lightbox-link"><img alt="Sample Distribution Network" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/15/distribution-3.svg" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-88c6c2274afaac211c0bfd3c51f49473"><img alt="Sample Distribution Network" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/15/distribution-3.svg"></a></p>
+<p><a href="#R-image-940ca25f90e18426b74082bb957a552f" class="lightbox-link"><img alt="Sample Distribution Network" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/15/distribution-3.svg" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-940ca25f90e18426b74082bb957a552f"><img alt="Sample Distribution Network" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/15/distribution-3.svg"></a></p>
 <p>Conceptually, we would want to determine the maximum number of units that could leave the distribution center without having excess laying around stores. Using the maximum flow algorithm, we would determine that the maximum number of units would be 15.</p>
-<p><a href="#R-image-688ec95a281ab5369f9755833de4a52c" class="lightbox-link"><img alt="Max Flow" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/16/distribution-3MAX.svg" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-688ec95a281ab5369f9755833de4a52c"><img alt="Max Flow" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/16/distribution-3MAX.svg"></a></p>
+<p><a href="#R-image-e694f0dcaa8b41631dcc7136fb2c2ad1" class="lightbox-link"><img alt="Max Flow" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/16/distribution-3MAX.svg" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-e694f0dcaa8b41631dcc7136fb2c2ad1"><img alt="Max Flow" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/16/distribution-3MAX.svg"></a></p>
 <p>The driving force in the Ford-Fulkerson algorithm, as well as other maximum flow algorithms, is the ability to find a path from a source to a target. Specifically, these algorithms use breadth first and depth first searches to discover possible paths.</p>
 <h2 id="searching">Searching</h2>
 <p>To get to introducing the searches, we will first discuss the basis of them. Those are the depth first traversal and the breadth first traversal. We will outline the premise of these traversals and then discuss how we can modify their algorithms for various tasks, such as path searches.</p>
 <p>We can perform these traversals on any type of graph. Conceptually, it will help to have a tree-like structure in mind to differentiate between depth first and breadth first.</p>
-<p><a href="#R-image-5e4d0a5c08d1db9a3a4376fa788ebbfe" class="lightbox-link"><img alt="Breadth VS Depth" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/16/8search_breadthVSdepth.svg" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-5e4d0a5c08d1db9a3a4376fa788ebbfe"><img alt="Breadth VS Depth" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/16/8search_breadthVSdepth.svg"></a></p>
+<p><a href="#R-image-8d8dc9867b58817ba0120e1ca1b40885" class="lightbox-link"><img alt="Breadth VS Depth" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/16/8search_breadthVSdepth.svg" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-8d8dc9867b58817ba0120e1ca1b40885"><img alt="Breadth VS Depth" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/16/8search_breadthVSdepth.svg"></a></p>
 
             <footer class="footline">
               
@@ -1739,12 +1739,12 @@ Motivation As we have discussed previously, graphs can have many applications. B
         <script>
           var contentLangs=['en'];
         </script>
-        <script src="/cc310/js/auto-complete.js?1737134918" defer></script>
-        <script src="/cc310/js/lunr/lunr.min.js?1737134918" defer></script>
-        <script src="/cc310/js/lunr/lunr.stemmer.support.min.js?1737134918" defer></script>
-        <script src="/cc310/js/lunr/lunr.multi.min.js?1737134918" defer></script>
-        <script src="/cc310/js/lunr/lunr.en.min.js?1737134918" defer></script>
-        <script src="/cc310/js/search.js?1737134918" defer></script>
+        <script src="/cc310/js/auto-complete.js?1787554064" defer></script>
+        <script src="/cc310/js/lunr/lunr.min.js?1787554064" defer></script>
+        <script src="/cc310/js/lunr/lunr.stemmer.support.min.js?1787554064" defer></script>
+        <script src="/cc310/js/lunr/lunr.multi.min.js?1787554064" defer></script>
+        <script src="/cc310/js/lunr/lunr.en.min.js?1787554064" defer></script>
+        <script src="/cc310/js/search.js?1787554064" defer></script>
       </div>
       <div id="R-homelinks" class="default-animation">
         <hr class="padding">
@@ -1757,7 +1757,7 @@ Motivation As we have discussed previously, graphs can have many applications. B
           <li data-nav-id="/cc310/00-introduction/02-navigating-canvas-codio/" class=""><a class="padding" href="/cc310/00-introduction/02-navigating-canvas-codio/">2. Navigating Canvas &amp; Codio</a></li>
           <li data-nav-id="/cc310/00-introduction/03-where-to-find-help/" class=""><a class="padding" href="/cc310/00-introduction/03-where-to-find-help/">3. Where to Find Help</a></li>
           <li data-nav-id="/cc310/00-introduction/05-how-to-learn-programming/" class=""><a class="padding" href="/cc310/00-introduction/05-how-to-learn-programming/">5. How to Learn Programming</a></li>
-          <li data-nav-id="/cc310/00-introduction/06-syllabus/" class=""><a class="padding" href="/cc310/00-introduction/06-syllabus/">6. Spring 2024 Syllabus</a></li>
+          <li data-nav-id="/cc310/00-introduction/06-syllabus/" class=""><a class="padding" href="/cc310/00-introduction/06-syllabus/">6. Fall 2026 Syllabus</a></li>
           <li data-nav-id="/cc310/00-introduction/07-plagiarism/" class=""><a class="padding" href="/cc310/00-introduction/07-plagiarism/">7. Plagiarism Policy</a></li></ul></li>
           <li data-nav-id="/cc310/01-review/" class=""><input type="checkbox" id="R-section-47267a69606b02bb5426fb4aee8732e8" aria-controls="R-subsections-47267a69606b02bb5426fb4aee8732e8"><label for="R-section-47267a69606b02bb5426fb4aee8732e8"><i class="fa-fw fas fa-chevron-down"></i><i class="fa-fw fas fa-chevron-right"></i><span class="a11y-only">Submenu Python Review</span></label><a class="padding" href="/cc310/01-review/"><b>1.  </b>Python Review</a><ul id="R-subsections-47267a69606b02bb5426fb4aee8732e8" class="morespace collapsible-menu">
           <li data-nav-id="/cc310/01-review/01-overview/" class=""><a class="padding" href="/cc310/01-review/01-overview/">1. Programming Overview</a></li>
@@ -2008,8 +2008,8 @@ Motivation As we have discussed previously, graphs can have many applications. B
         </div>
       </div>
     </aside>
-    <script src="/cc310/js/clipboard.min.js?1737134918" defer></script>
-    <script src="/cc310/js/perfect-scrollbar.min.js?1737134918" defer></script>
-    <script src="/cc310/js/theme.js?1737134918" defer></script>
+    <script src="/cc310/js/clipboard.min.js?1787554064" defer></script>
+    <script src="/cc310/js/perfect-scrollbar.min.js?1787554064" defer></script>
+    <script src="/cc310/js/theme.js?1787554064" defer></script>
   </body>
 </html>

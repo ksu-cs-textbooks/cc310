@@ -1577,18 +1577,18 @@
     <link href="/cc310/09-trees/index.xml" rel="alternate" type="application/rss+xml" title="Trees :: CC 310 Textbook">
     <link href="/cc310/09-trees/tele.html" rel="alternate" type="text/html" title="Trees :: CC 310 Textbook">
     <link href="/cc310/09-trees/embed.html" rel="alternate" type="text/html" title="Trees :: CC 310 Textbook">
-    <link href="/cc310/css/fontawesome-all.min.css?1737134928" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/fontawesome-all.min.css?1737134928" rel="stylesheet"></noscript>
-    <link href="/cc310/css/nucleus.css?1737134928" rel="stylesheet">
-    <link href="/cc310/css/auto-complete.css?1737134928" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/auto-complete.css?1737134928" rel="stylesheet"></noscript>
-    <link href="/cc310/css/perfect-scrollbar.min.css?1737134928" rel="stylesheet">
-    <link href="/cc310/css/fonts.css?1737134928" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/fonts.css?1737134928" rel="stylesheet"></noscript>
-    <link href="/cc310/css/theme.css?1737134928" rel="stylesheet">
-    <link href="/cc310/css/theme-auto.css?1737134928" rel="stylesheet" id="R-variant-style">
-    <link href="/cc310/css/chroma-auto.css?1737134928" rel="stylesheet" id="R-variant-chroma-style">
-    <link href="/cc310/css/variant.css?1737134928" rel="stylesheet">
-    <link href="/cc310/css/print.css?1737134928" rel="stylesheet" media="print">
-    <link href="/cc310/css/format-print.css?1737134928" rel="stylesheet">
-    <script src="/cc310/js/variant.js?1737134928"></script>
+    <link href="/cc310/css/fontawesome-all.min.css?1787554072" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/fontawesome-all.min.css?1787554072" rel="stylesheet"></noscript>
+    <link href="/cc310/css/nucleus.css?1787554072" rel="stylesheet">
+    <link href="/cc310/css/auto-complete.css?1787554072" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/auto-complete.css?1787554072" rel="stylesheet"></noscript>
+    <link href="/cc310/css/perfect-scrollbar.min.css?1787554072" rel="stylesheet">
+    <link href="/cc310/css/fonts.css?1787554072" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc310/css/fonts.css?1787554072" rel="stylesheet"></noscript>
+    <link href="/cc310/css/theme.css?1787554072" rel="stylesheet">
+    <link href="/cc310/css/theme-auto.css?1787554072" rel="stylesheet" id="R-variant-style">
+    <link href="/cc310/css/chroma-auto.css?1787554072" rel="stylesheet" id="R-variant-chroma-style">
+    <link href="/cc310/css/variant.css?1787554072" rel="stylesheet">
+    <link href="/cc310/css/print.css?1787554072" rel="stylesheet" media="print">
+    <link href="/cc310/css/format-print.css?1787554072" rel="stylesheet">
+    <script src="/cc310/js/variant.js?1787554072"></script>
     <script>
       window.relearn = window.relearn || {};
       window.relearn.relBasePath='..';
@@ -1608,7 +1608,7 @@
       window.T_N_results_found = `{1} results found for "{0}"`;
     </script>
     
-    <link href="/cc310/css/custom.css?1737134928" rel="stylesheet">
+    <link href="/cc310/css/custom.css?1787554072" rel="stylesheet">
   </head>
   <body class="mobile-support print disableInlineCopyToClipboard" data-url="/cc310/09-trees/">
     <div id="R-body" class="default-animation">
@@ -1670,19 +1670,19 @@
 <p>For the next data structure in the course, we will cover trees, which are used to show hierarchical data. Trees can have many shapes and sizes and there is a wide variety of data that can be organized using them. Real world data that is appropriate for trees can include: family trees, management structures, file systems, biological classifications, anatomical structures and much more.</p>
 <hr>
 <p>We can look at an example of a tree and the relationships they can show. Consider this file tree; it has folders and files in folders.</p>
-<p><a href="#R-image-254ff67812e0f8688da2b54938ea7fa2" class="lightbox-link"><img alt="File Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2FileTree.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-254ff67812e0f8688da2b54938ea7fa2"><img alt="File Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2FileTree.png"></a></p>
+<p><a href="#R-image-8d24fb4e159e89e611f2b7d3dfb104e3" class="lightbox-link"><img alt="File Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2FileTree.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-8d24fb4e159e89e611f2b7d3dfb104e3"><img alt="File Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2FileTree.png"></a></p>
 <p>If we wanted to access the file <code>elm.txt</code>, we would have to follow this file path: <code>Foo/B/Q/E/elm.txt</code>. We can similarly store the file structure as a tree like we below. As before, if we wanted to get to the file <code>elm.txt</code> we would navigate the tree in the order: <code>Foo -&gt; B -&gt; Q -&gt; E -&gt; elm.txt</code>. As mentioned before, trees can be used on very diverse data sets; they are not limited to file trees!</p>
-<p><a href="#R-image-c82f8ab522974c5fca3b6f34fea002da" class="lightbox-link"><img alt="File Tree as Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_FileTree.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-c82f8ab522974c5fca3b6f34fea002da"><img alt="File Tree as Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_FileTree.png"></a></p>
+<p><a href="#R-image-f684acf5ff0fcccf21c1be29d419d830" class="lightbox-link"><img alt="File Tree as Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_FileTree.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-f684acf5ff0fcccf21c1be29d419d830"><img alt="File Tree as Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_FileTree.png"></a></p>
 <h2 id="what-are-trees">What are trees?</h2>
 <p>In the last module we talked about strings which are a linear data structure. To be explicit, this means that the elements in a string form a line of characters. A tree, by contrast, is a <strong>hierarchal structure</strong> which is utilized best in multidimensional data. Going back to our file tree example, folders are not limited to just one file, there can be multiple files contained in a single folder- thus making it multidimensional.</p>
 <p>Consider the string &ldquo;abc123&rdquo;; this is a linear piece of data where there is exactly one character after another. We can use trees to show linear data as well.</p>
-<p><a href="#R-image-fc2df5cd8f60572e2f9593efc96c8bc6" class="lightbox-link"><img alt="String as Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_String.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-fc2df5cd8f60572e2f9593efc96c8bc6"><img alt="String as Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_String.png"></a></p>
+<p><a href="#R-image-53fdfcffb6bebc15743ca5b77604c58b" class="lightbox-link"><img alt="String as Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_String.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-53fdfcffb6bebc15743ca5b77604c58b"><img alt="String as Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_String.png"></a></p>
 <p>While trees <em>can</em> be used for linear data, it would be excessive and inefficient to implement them for single strings. In an upcoming module, we will see how we can use trees to represent any number of strings! For example, this tree below contains 7 words: &lsquo;a&rsquo;, &lsquo;an&rsquo;, &lsquo;and&rsquo;, &lsquo;ant&rsquo;, &lsquo;any&rsquo;, &lsquo;all&rsquo;, and &lsquo;alp&rsquo;.</p>
-<p><a href="#R-image-e94598a02222bd5f0c5bfc94a289347c" class="lightbox-link"><img alt="Small Words" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_SmallWords.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-e94598a02222bd5f0c5bfc94a289347c"><img alt="Small Words" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_SmallWords.png"></a></p>
+<p><a href="#R-image-cb5c1cfc28305eef30f253dc48c19123" class="lightbox-link"><img alt="Small Words" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_SmallWords.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-cb5c1cfc28305eef30f253dc48c19123"><img alt="Small Words" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_SmallWords.png"></a></p>
 <p>In the next sections, we will discuss the properties of a tree data structure and how we would design one ourselves. Once we have a good understanding of trees and the properties of trees, we will implement our own.</p>
 
             <footer class="footline">
@@ -1721,15 +1721,15 @@
 
 <p><a href="/cc310/09-trees/02-general-terms/video/">Video Materials</a></p>
 <p>To get ourselves comfortable in working with trees, we will outline some standard vocabulary. Throughout this section, we will use the following tree as a guiding example for visualizing the definitions.<br>
-<a href="#R-image-49a764a3f5ba65293ea90499b101d3eb" class="lightbox-link"><img alt="Blank" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Blank.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-49a764a3f5ba65293ea90499b101d3eb"><img alt="Blank" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Blank.png"></a></p>
+<a href="#R-image-d2974ee9268e899e98f3f7928cd2818b" class="lightbox-link"><img alt="Blank" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Blank.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-d2974ee9268e899e98f3f7928cd2818b"><img alt="Blank" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Blank.png"></a></p>
 <h2 id="definitions">Definitions</h2>
 <ul>
 <li><code>Node</code> - the general term for a structure which contains an item, such as a character or even another data structure.</li>
 <li><code>Edge</code> - the connection between two nodes. In a tree, the edge will be pointing in a downward direction.</li>
 </ul>
-<p><a href="#R-image-1d4786b7e4702bf26e26dc64ab260efd" class="lightbox-link"><img alt="Nodes and Edges" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_NodeEdge.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-1d4786b7e4702bf26e26dc64ab260efd"><img alt="Nodes and Edges" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_NodeEdge.png"></a></p>
+<p><a href="#R-image-9a2c63160d68f81590f51d94f5751ac7" class="lightbox-link"><img alt="Nodes and Edges" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_NodeEdge.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-9a2c63160d68f81590f51d94f5751ac7"><img alt="Nodes and Edges" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_NodeEdge.png"></a></p>
 <p>This tree has five edges and six nodes. There is no limit to the number of nodes in a tree. The only stipulation is that the tree is <code>fully connected</code>. This means that there cannot be disjoint portions of the tree. We will look at examples in the next section.</p>
 
   
@@ -1745,8 +1745,8 @@
 <ul>
 <li><code>Root</code> - the topmost node of the tree</li>
 </ul>
-<p><a href="#R-image-ac81e8174399a3ab54e662ad41ebaae9" class="lightbox-link"><img alt="Root" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Root.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-ac81e8174399a3ab54e662ad41ebaae9"><img alt="Root" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Root.png"></a></p>
+<p><a href="#R-image-8f51f83845d5100e2b3571cb9d30dffa" class="lightbox-link"><img alt="Root" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Root.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-8f51f83845d5100e2b3571cb9d30dffa"><img alt="Root" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Root.png"></a></p>
 <p>To be a tree, there must be exactly one root. Having multiple roots, will result in a <code>cycle</code> or a tree that is not <code>fully connected</code>. In short, a <code>cycle</code> is a loop in the tree.</p>
 <hr>
 <ul>
@@ -1754,10 +1754,10 @@
 <li><code>Child</code> - a node with an edge that connects to another node closer to the root.
 <ul>
 <li>In a general tree, the children of a node are an unordered set. There is not a fixed or defined order for generic trees.
-<a href="#R-image-359ed227fe03abf917f6e592d34401d9" class="lightbox-link"><img alt="Parent and Child" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_ParentChild1.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-359ed227fe03abf917f6e592d34401d9"><img alt="Parent and Child" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_ParentChild1.png"></a>
-<a href="#R-image-b964b395544f8bff9f26c485e3d16b12" class="lightbox-link"><img alt="Parent and Child" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_ParentChild2.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-b964b395544f8bff9f26c485e3d16b12"><img alt="Parent and Child" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_ParentChild2.png"></a>
+<a href="#R-image-c37efcc33c107e3adfde17c9fb0cdf7e" class="lightbox-link"><img alt="Parent and Child" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_ParentChild1.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-c37efcc33c107e3adfde17c9fb0cdf7e"><img alt="Parent and Child" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_ParentChild1.png"></a>
+<a href="#R-image-63f28f1af5084ef28ef82afb41372cb1" class="lightbox-link"><img alt="Parent and Child" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_ParentChild2.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-63f28f1af5084ef28ef82afb41372cb1"><img alt="Parent and Child" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_ParentChild2.png"></a>
 In a tree, child nodes must have exactly one parent node. If a child node has more than one parent, then a <code>cycle</code> will occur. If there is a node without a parent node, then this is necessarily the root node. There is no limit to the number of child nodes a parent node can have, but to be a parent node, the node must have at least one child node.</li>
 </ul>
 </li>
@@ -1765,8 +1765,8 @@ In a tree, child nodes must have exactly one parent node. If a child node has mo
 <hr>
 <ul>
 <li><code>Leaf</code> - a node with no children.
-<a href="#R-image-02bdbc312da66d0f6cf5011bf81640d7" class="lightbox-link"><img alt="Leaf" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Leaf.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-02bdbc312da66d0f6cf5011bf81640d7"><img alt="Leaf" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Leaf.png"></a>
+<a href="#R-image-8482fb574312f609533382192eed031a" class="lightbox-link"><img alt="Leaf" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Leaf.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-8482fb574312f609533382192eed031a"><img alt="Leaf" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Leaf.png"></a>
 This tree has four leaves. There is no limit to how many leaves can be in a tree.</li>
 </ul>
 <hr>
@@ -1775,8 +1775,8 @@ This tree has four leaves. There is no limit to how many leaves can be in a tree
 <ul>
 <li><code>Degree of a node</code> - the number of children a node has. The degree of a leaf is zero.</li>
 <li><code>Degree of a tree</code> - the degree of an entire tree is the <strong>largest</strong> degree of any node found in the tree.
-<a href="#R-image-4a48e31ec16df07560baaf75322c4259" class="lightbox-link"><img alt="Degree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Degree.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-4a48e31ec16df07560baaf75322c4259"><img alt="Degree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Degree.png"></a></li>
+<a href="#R-image-1e5e23ed47465f98081f5a38c60cbed7" class="lightbox-link"><img alt="Degree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Degree.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-1e5e23ed47465f98081f5a38c60cbed7"><img alt="Degree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Degree.png"></a></li>
 </ul>
 </li>
 </ul>
@@ -1784,8 +1784,8 @@ This tree has four leaves. There is no limit to how many leaves can be in a tree
 <hr>
 <ul>
 <li>A <code>tree</code> is defined recursively. This means that each child of the root is the root of another tree and the children of those are roots to trees as well. Again, this is a recursive definition so it will continue to the leaves. The leaves are also trees with just a single node as the root.<br>
-<a href="#R-image-b04f67be8ac8164af43f203937f6b91d" class="lightbox-link"><img alt="Subtrees" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_SubTree.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-b04f67be8ac8164af43f203937f6b91d"><img alt="Subtrees" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_SubTree.png"></a>
+<a href="#R-image-4e35a867d657a8ddc6efb2bacffa1b99" class="lightbox-link"><img alt="Subtrees" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_SubTree.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-4e35a867d657a8ddc6efb2bacffa1b99"><img alt="Subtrees" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_SubTree.png"></a>
 In our example tree, we have six trees. Each tree is outlined in a red dashed circle:
 <ul>
 <li>the main tree,
@@ -1841,18 +1841,18 @@ In our example tree, we have six trees. Each tree is outlined in a red dashed ci
 <ul>
 <li>
 <p>A tree with a single node; just a root,
-<a href="#R-image-60679b005777604aea8bb1444ada1d29" class="lightbox-link"><img alt="Single" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Simple.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-60679b005777604aea8bb1444ada1d29"><img alt="Single" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Simple.png"></a></p>
+<a href="#R-image-84f8902cfc166eaf61a524693234ded8" class="lightbox-link"><img alt="Single" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Simple.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-84f8902cfc166eaf61a524693234ded8"><img alt="Single" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Simple.png"></a></p>
 </li>
 <li>
 <p>A tree where each node has a single child, or
-<a href="#R-image-b42f70fa0e1bdc4693a339eeb94fccff" class="lightbox-link"><img alt="Linear" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Linear.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-b42f70fa0e1bdc4693a339eeb94fccff"><img alt="Linear" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Linear.png"></a></p>
+<a href="#R-image-73c599704da8ed2364e56d43e19092f7" class="lightbox-link"><img alt="Linear" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Linear.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-73c599704da8ed2364e56d43e19092f7"><img alt="Linear" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Linear.png"></a></p>
 </li>
 <li>
 <p>A tree where nodes have many children.
-<a href="#R-image-d33ab1158491f37e6c7fc536bbba1544" class="lightbox-link"><img alt="Linear" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Wide.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-d33ab1158491f37e6c7fc536bbba1544"><img alt="Linear" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Wide.png"></a></p>
+<a href="#R-image-4d3c7199e76a9dd6fb0d8eeb6600d066" class="lightbox-link"><img alt="Linear" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Wide.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-4d3c7199e76a9dd6fb0d8eeb6600d066"><img alt="Linear" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Wide.png"></a></p>
 </li>
 </ul>
 <h2 id="invalid-trees">Invalid Trees</h2>
@@ -1860,26 +1860,26 @@ In our example tree, we have six trees. Each tree is outlined in a red dashed ci
 <ul>
 <li>
 <p>A cycle
-<a href="#R-image-91e03c25c87608b35b3b49ca02324dd7" class="lightbox-link"><img alt="Cycle" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Cycle.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-91e03c25c87608b35b3b49ca02324dd7"><img alt="Cycle" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Cycle.png"></a>
+<a href="#R-image-24ee2102fa3801568050fd48a32011d1" class="lightbox-link"><img alt="Cycle" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Cycle.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-24ee2102fa3801568050fd48a32011d1"><img alt="Cycle" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Cycle.png"></a>
 Again, cycles are essentially loops that occur in our tree. In this example, we see that our leaf has two parents. One way to determine whether your data structure has a cycle is if there is more than one way to get from the root to any node.</p>
 </li>
 <li>
 <p>A cycle
-<a href="#R-image-2ff490aa50e34cc0cba48efa8d26cd2b" class="lightbox-link"><img alt="Cycle" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Cycle2.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-2ff490aa50e34cc0cba48efa8d26cd2b"><img alt="Cycle" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Cycle2.png"></a>
+<a href="#R-image-38818ffe62df294433ff6e3baa261939" class="lightbox-link"><img alt="Cycle" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Cycle2.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-38818ffe62df294433ff6e3baa261939"><img alt="Cycle" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Cycle2.png"></a>
 Here we can see another cycle. In this case, the node immediately after the root has two parents, which is a clue that a cycle exists. Another test</p>
 </li>
 <li>
 <p>Two Roots
-<a href="#R-image-5aad213669a69298312215499278b2d2" class="lightbox-link"><img alt="Two Roots" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_TwoRoots.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-5aad213669a69298312215499278b2d2"><img alt="Two Roots" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_TwoRoots.png"></a>
+<a href="#R-image-564bb2781cd79d968bfd959410a9a956" class="lightbox-link"><img alt="Two Roots" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_TwoRoots.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-564bb2781cd79d968bfd959410a9a956"><img alt="Two Roots" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_TwoRoots.png"></a>
 Trees must have a single root. In this instance, it may look like we have a tree with two roots. Working through this, we also see that the node in the center has two parents.</p>
 </li>
 <li>
 <p>Two Trees
-<a href="#R-image-12f97bc7c6ce86fd1d2bc4386a6ba7f7" class="lightbox-link"><img alt="Double Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_DoubleTree.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-12f97bc7c6ce86fd1d2bc4386a6ba7f7"><img alt="Double Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_DoubleTree.png"></a>
+<a href="#R-image-f7f77557fe4659bcfdc5d441c588aaff" class="lightbox-link"><img alt="Double Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_DoubleTree.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-f7f77557fe4659bcfdc5d441c588aaff"><img alt="Double Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_DoubleTree.png"></a>
 This example would be considered two trees, not a tree with two parts. In this figure, we have two fully connected components. Since they are not connected to each other, this is not a single tree.</p>
 </li>
 </ul>
@@ -1913,11 +1913,11 @@ This example would be considered two trees, not a tree with two parts. In this f
 <hr>
 <h3 id="mytree">MyTree</h3>
 <p>Recall that trees are defined recursively so we can build them from the leaves up where each leaf is a tree itself. Each tree will have three properties: the item it contains as an object, its parent node of type MyTree, and its children as a list of MyTrees. Upon instantiation of a new MyTree, we will set the item value and initialize the parent node to None and the children to an empty list of type MyTree.</p>
-<p><a href="#R-image-1383717ed563cfc4ca30fa6fe49eae95" class="lightbox-link"><img alt="UML" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/tree_uml.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-1383717ed563cfc4ca30fa6fe49eae95"><img alt="UML" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/tree_uml.png"></a></p>
+<p><a href="#R-image-19cd25662043dde53f9187dc885f77f4" class="lightbox-link"><img alt="UML" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/tree_uml.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-19cd25662043dde53f9187dc885f77f4"><img alt="UML" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/tree_uml.png"></a></p>
 <p>Suppose that we wanted to construct the following tree.</p>
-<p><a href="#R-image-f18b30cf6e184a961e9a5965f21e3ffa" class="lightbox-link"><img alt="Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Implementation.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-f18b30cf6e184a961e9a5965f21e3ffa"><img alt="Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Implementation.png"></a></p>
+<p><a href="#R-image-19287d474cb464487629b55ecf15fae9" class="lightbox-link"><img alt="Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Implementation.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-19287d474cb464487629b55ecf15fae9"><img alt="Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Implementation.png"></a></p>
 <p>We would start by initializing each node as a tree with no parent, no children, and the item in this instance would be the characters. Then we build it up level by level by add the appropriate children to the respective parent.</p>
 
   
@@ -2008,8 +2008,8 @@ This example would be considered two trees, not a tree with two parts. In this f
 </span></span><span class="line"><span class="cl">    ELSE
 </span></span><span class="line"><span class="cl">        return FALSE
 </span></span><span class="line"><span class="cl">end function</span></span></code></pre></div><p>As with adding a child, we need to ensure that we are in the &lsquo;right place&rsquo; when attempting to remove a child. When removing a child, we are not &rsquo;erasing&rsquo; it, we are just cutting the tie from parent to child and child to parent. Consider removing <code>d</code> from <code>a</code>. Visually, we would have two disjoint trees, shown below:</p>
-<p><a href="#R-image-9adbdf974df0df5804c03e44c41c4298" class="lightbox-link"><img alt="Tree 2" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Implementation2.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-9adbdf974df0df5804c03e44c41c4298"><img alt="Tree 2" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Implementation2.png"></a></p>
+<p><a href="#R-image-bbbb68b7fc066204dd1b38db0cf767ab" class="lightbox-link"><img alt="Tree 2" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/2Tree_Implementation2.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-bbbb68b7fc066204dd1b38db0cf767ab"><img alt="Tree 2" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/2Tree_Implementation2.png"></a></p>
 <p>In code, we would have:</p>
 <ul>
 <li>MyTree <code>a</code> with parent_node = None, item = &lsquo;A&rsquo;, children = {<code>b</code>,<code>c</code>}</li>
@@ -2048,8 +2048,8 @@ This example would be considered two trees, not a tree with two parts. In this f
 <a href="https://www.youtube.com/watch?v=uSagfd4L2D8">YouTube Video</a>
 
 <p>Many of the terms used in trees relate to terms used in family trees. Having this in mind can help us to better understand some of the terminology involved with abstract trees. Here we have a sample family tree.
-<a href="#R-image-e412cde0f652e35750af3211d8e21180" class="lightbox-link"><img alt="Family Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_FamilyTree.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-e412cde0f652e35750af3211d8e21180"><img alt="Family Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_FamilyTree.png"></a></p>
+<a href="#R-image-a0117922be1703969cd5aba8e3d6cf7b" class="lightbox-link"><img alt="Family Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_FamilyTree.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-a0117922be1703969cd5aba8e3d6cf7b"><img alt="Family Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_FamilyTree.png"></a></p>
 <ul>
 <li><code>Ancestor</code> - The ancestors of a node are those reached from child to parent relationships. We can think of this as our parents and our parent&rsquo;s parents, and so on.
 <ul>
@@ -2058,49 +2058,49 @@ This example would be considered two trees, not a tree with two parts. In this f
 <li>Ava&rsquo;s ancestors: <u>Uzzi, Joe, Myra</u>. This is because, <strong>Uzzi</strong> is the parent of Ava, <strong>Joe</strong> is the parent of Uzzi, and <strong>Myra</strong> is the parent of Joe. Try to work out the following and click the name to reveal the ancestors.
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-19b559b95cf88097a5849f5481278ac3" aria-controls="R-expandcontent-19b559b95cf88097a5849f5481278ac3" >
-    <label class="expand-label" for="R-expand-19b559b95cf88097a5849f5481278ac3" >
+    <input type="checkbox" id="R-expand-380c37fc5bb82c6f5f215576f2e4e246" aria-controls="R-expandcontent-380c37fc5bb82c6f5f215576f2e4e246" >
+    <label class="expand-label" for="R-expand-380c37fc5bb82c6f5f215576f2e4e246" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Uma:
     </label>
-    <div id="R-expandcontent-19b559b95cf88097a5849f5481278ac3" class="expand-content">
+    <div id="R-expandcontent-380c37fc5bb82c6f5f215576f2e4e246" class="expand-content">
 
 <u>Zia, Myra</u> - <strong>Zia</strong> is the parent of Uma and <strong>Myra</strong> is the parent of Zia.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-576576e8099a517171eab0ec5697d88b" aria-controls="R-expandcontent-576576e8099a517171eab0ec5697d88b" >
-    <label class="expand-label" for="R-expand-576576e8099a517171eab0ec5697d88b" >
+    <input type="checkbox" id="R-expand-10e82361063119468dbf15ff267bbab6" aria-controls="R-expandcontent-10e82361063119468dbf15ff267bbab6" >
+    <label class="expand-label" for="R-expand-10e82361063119468dbf15ff267bbab6" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Myra:
     </label>
-    <div id="R-expandcontent-576576e8099a517171eab0ec5697d88b" class="expand-content">
+    <div id="R-expandcontent-10e82361063119468dbf15ff267bbab6" class="expand-content">
 
 <u>None</u> - Myra does not have a parent node.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-deb749dc6c46212660fee86a3a7d2c8b" aria-controls="R-expandcontent-deb749dc6c46212660fee86a3a7d2c8b" >
-    <label class="expand-label" for="R-expand-deb749dc6c46212660fee86a3a7d2c8b" >
+    <input type="checkbox" id="R-expand-c3591e3258bb57805e9872e5cdfc8b53" aria-controls="R-expandcontent-c3591e3258bb57805e9872e5cdfc8b53" >
+    <label class="expand-label" for="R-expand-c3591e3258bb57805e9872e5cdfc8b53" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Raju:
     </label>
-    <div id="R-expandcontent-deb749dc6c46212660fee86a3a7d2c8b" class="expand-content">
+    <div id="R-expandcontent-c3591e3258bb57805e9872e5cdfc8b53" class="expand-content">
 
 <u>Myra</u> - <strong>Myra</strong> is the parent of Raju.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-82b8b1775d5fa77720b1b57a0d8d52fb" aria-controls="R-expandcontent-82b8b1775d5fa77720b1b57a0d8d52fb" >
-    <label class="expand-label" for="R-expand-82b8b1775d5fa77720b1b57a0d8d52fb" >
+    <input type="checkbox" id="R-expand-179012337be561a98fd457963e9bb030" aria-controls="R-expandcontent-179012337be561a98fd457963e9bb030" >
+    <label class="expand-label" for="R-expand-179012337be561a98fd457963e9bb030" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Bev:
     </label>
-    <div id="R-expandcontent-82b8b1775d5fa77720b1b57a0d8d52fb" class="expand-content">
+    <div id="R-expandcontent-179012337be561a98fd457963e9bb030" class="expand-content">
 
 <u>Uzzi, Joe, Myra</u> - <strong>Uzzi</strong> is the parent of Bev, <strong>Joe</strong> is the parent of Uzzi, and <strong>Myra</strong> is the parent of Joe.</div>
 </div></li>
@@ -2115,49 +2115,49 @@ This example would be considered two trees, not a tree with two parts. In this f
 <li>Ava&rsquo;s descendants: <u>None</u>. Ava has no child nodes and thus, no descendants. Try to work out the following and click the name to reveal the descendants.
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-337352c8f3242c2ef04d413e3c057e91" aria-controls="R-expandcontent-337352c8f3242c2ef04d413e3c057e91" >
-    <label class="expand-label" for="R-expand-337352c8f3242c2ef04d413e3c057e91" >
+    <input type="checkbox" id="R-expand-daabbcf1ce0b577cccb8aa055f62de02" aria-controls="R-expandcontent-daabbcf1ce0b577cccb8aa055f62de02" >
+    <label class="expand-label" for="R-expand-daabbcf1ce0b577cccb8aa055f62de02" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Uma:
     </label>
-    <div id="R-expandcontent-337352c8f3242c2ef04d413e3c057e91" class="expand-content">
+    <div id="R-expandcontent-daabbcf1ce0b577cccb8aa055f62de02" class="expand-content">
 
 <u>Ang</u> - <strong>Ang</strong> is the child of Uma</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-91444dc9ed8ffb6c656edd0ba330e40f" aria-controls="R-expandcontent-91444dc9ed8ffb6c656edd0ba330e40f" >
-    <label class="expand-label" for="R-expand-91444dc9ed8ffb6c656edd0ba330e40f" >
+    <input type="checkbox" id="R-expand-0be3356554cdcbd989053a9a4b51d758" aria-controls="R-expandcontent-0be3356554cdcbd989053a9a4b51d758" >
+    <label class="expand-label" for="R-expand-0be3356554cdcbd989053a9a4b51d758" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Myra:
     </label>
-    <div id="R-expandcontent-91444dc9ed8ffb6c656edd0ba330e40f" class="expand-content">
+    <div id="R-expandcontent-0be3356554cdcbd989053a9a4b51d758" class="expand-content">
 
 <u>Raju, Joe, Zia, Uzzi, Bert, Uma, Bev, Ava, Ang, Isla, Eoin</u> - All of the nodes in a tree will be descendants of the root. To work it out: <strong>Raju, Joe</strong> and <strong>Zia</strong> are the children of Myra, <strong>Uma</strong> is the child of Zia, <strong>Ang</strong> is the child of Uma, and we can work the rest out for Joe&rsquo;s children.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-4657d8be6089f06fa6d8a7de6a088340" aria-controls="R-expandcontent-4657d8be6089f06fa6d8a7de6a088340" >
-    <label class="expand-label" for="R-expand-4657d8be6089f06fa6d8a7de6a088340" >
+    <input type="checkbox" id="R-expand-286305a0e53841a8a5d8ebc531abd28b" aria-controls="R-expandcontent-286305a0e53841a8a5d8ebc531abd28b" >
+    <label class="expand-label" for="R-expand-286305a0e53841a8a5d8ebc531abd28b" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Raju:
     </label>
-    <div id="R-expandcontent-4657d8be6089f06fa6d8a7de6a088340" class="expand-content">
+    <div id="R-expandcontent-286305a0e53841a8a5d8ebc531abd28b" class="expand-content">
 
 <u>None</u> - Raju has no child nodes.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-aedfcbf05c67f378c42e9475d4e27454" aria-controls="R-expandcontent-aedfcbf05c67f378c42e9475d4e27454" >
-    <label class="expand-label" for="R-expand-aedfcbf05c67f378c42e9475d4e27454" >
+    <input type="checkbox" id="R-expand-7626afcc37b69e6d52349feb28b6972a" aria-controls="R-expandcontent-7626afcc37b69e6d52349feb28b6972a" >
+    <label class="expand-label" for="R-expand-7626afcc37b69e6d52349feb28b6972a" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Bev:
     </label>
-    <div id="R-expandcontent-aedfcbf05c67f378c42e9475d4e27454" class="expand-content">
+    <div id="R-expandcontent-7626afcc37b69e6d52349feb28b6972a" class="expand-content">
 
 <u>Isla, Eoin</u> - <strong>Isla</strong> is the child of Bev and <strong>Eoin</strong> is the child of Isla.</div>
 </div></li>
@@ -2172,49 +2172,49 @@ This example would be considered two trees, not a tree with two parts. In this f
 <li>Ava&rsquo;s siblings: <u>Bev</u> - Uzzi is the parent node of Ava; Uzzi has two child nodes, Ava and <strong>Bev</strong>. Try to work out the following and click the name to reveal the siblings.
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-895accf08564c704df667d6dc4ec5c09" aria-controls="R-expandcontent-895accf08564c704df667d6dc4ec5c09" >
-    <label class="expand-label" for="R-expand-895accf08564c704df667d6dc4ec5c09" >
+    <input type="checkbox" id="R-expand-453da7ccb75b6ada76b441f9932b3c30" aria-controls="R-expandcontent-453da7ccb75b6ada76b441f9932b3c30" >
+    <label class="expand-label" for="R-expand-453da7ccb75b6ada76b441f9932b3c30" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Uma:
     </label>
-    <div id="R-expandcontent-895accf08564c704df667d6dc4ec5c09" class="expand-content">
+    <div id="R-expandcontent-453da7ccb75b6ada76b441f9932b3c30" class="expand-content">
 
 <u>None</u> - Zia is the parent node of Uma; Zia has only one child node, Uma.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-2471b758d5d7c207c4d3806a6ff7f7c6" aria-controls="R-expandcontent-2471b758d5d7c207c4d3806a6ff7f7c6" >
-    <label class="expand-label" for="R-expand-2471b758d5d7c207c4d3806a6ff7f7c6" >
+    <input type="checkbox" id="R-expand-daf08b9e930eecaf92d173a166211bc8" aria-controls="R-expandcontent-daf08b9e930eecaf92d173a166211bc8" >
+    <label class="expand-label" for="R-expand-daf08b9e930eecaf92d173a166211bc8" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Myra:
     </label>
-    <div id="R-expandcontent-2471b758d5d7c207c4d3806a6ff7f7c6" class="expand-content">
+    <div id="R-expandcontent-daf08b9e930eecaf92d173a166211bc8" class="expand-content">
 
 <u>None</u> - Myra is the root and thus does not have a parent node resulting in no siblings.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-809c2361994300e4ebe4a6f5799e881a" aria-controls="R-expandcontent-809c2361994300e4ebe4a6f5799e881a" >
-    <label class="expand-label" for="R-expand-809c2361994300e4ebe4a6f5799e881a" >
+    <input type="checkbox" id="R-expand-7aae775ce7267f37539972029d402c4e" aria-controls="R-expandcontent-7aae775ce7267f37539972029d402c4e" >
+    <label class="expand-label" for="R-expand-7aae775ce7267f37539972029d402c4e" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Raju:
     </label>
-    <div id="R-expandcontent-809c2361994300e4ebe4a6f5799e881a" class="expand-content">
+    <div id="R-expandcontent-7aae775ce7267f37539972029d402c4e" class="expand-content">
 
 <u>Joe, Zia</u> -  Myra is the parent node of Raju; Myra has three child nodes, <strong>Joe</strong>, <strong>Zia</strong>, and Raju</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-f188c00dc167a89a464ac6841e51fe7b" aria-controls="R-expandcontent-f188c00dc167a89a464ac6841e51fe7b" >
-    <label class="expand-label" for="R-expand-f188c00dc167a89a464ac6841e51fe7b" >
+    <input type="checkbox" id="R-expand-1b47a855c7eb1038b41e7be40bddf816" aria-controls="R-expandcontent-1b47a855c7eb1038b41e7be40bddf816" >
+    <label class="expand-label" for="R-expand-1b47a855c7eb1038b41e7be40bddf816" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Bev:
     </label>
-    <div id="R-expandcontent-f188c00dc167a89a464ac6841e51fe7b" class="expand-content">
+    <div id="R-expandcontent-1b47a855c7eb1038b41e7be40bddf816" class="expand-content">
 
 <u>Ava</u> - Uzzi is the parent node of Bev; Uzzi has two child nodes, Bev and <strong>Ava</strong>.</div>
 </div></li>
@@ -2244,81 +2244,81 @@ This example would be considered two trees, not a tree with two parts. In this f
 <a href="https://www.youtube.com/watch?v=86uWWXaanCo">YouTube Video</a>
 
 <p>We can describe the sizes of trees and position of nodes using different terminology, like level, depth, and height.</p>
-<p><a href="#R-image-bcd181815c3227533001c0651f01914d" class="lightbox-link"><img alt="Family Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_FamilyTree.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-bcd181815c3227533001c0651f01914d"><img alt="Family Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_FamilyTree.png"></a></p>
+<p><a href="#R-image-b665442c6e4c152d6e40159b975813f5" class="lightbox-link"><img alt="Family Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_FamilyTree.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-b665442c6e4c152d6e40159b975813f5"><img alt="Family Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_FamilyTree.png"></a></p>
 <ul>
 <li><code>Level</code> - The level of a node characterizes the distance between the node and the root. The root of the tree is considered level 1. As you move away from the tree, the level increases by one.
 <ul>
 <li>For our family tree example, what nodes are in the following levels? Think about the answer and then click corresponding arrow.
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-2a1a46b5fcdae14bead107eee3bdc384" aria-controls="R-expandcontent-2a1a46b5fcdae14bead107eee3bdc384" >
-    <label class="expand-label" for="R-expand-2a1a46b5fcdae14bead107eee3bdc384" >
+    <input type="checkbox" id="R-expand-eb531dcf41584e733c4d71815dc11eea" aria-controls="R-expandcontent-eb531dcf41584e733c4d71815dc11eea" >
+    <label class="expand-label" for="R-expand-eb531dcf41584e733c4d71815dc11eea" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Level 1:
     </label>
-    <div id="R-expandcontent-2a1a46b5fcdae14bead107eee3bdc384" class="expand-content">
+    <div id="R-expandcontent-eb531dcf41584e733c4d71815dc11eea" class="expand-content">
 
 <u>Myra</u> - Level 1 is always the root</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-f4d9e64283ad96b1e499c21d84fe388c" aria-controls="R-expandcontent-f4d9e64283ad96b1e499c21d84fe388c" >
-    <label class="expand-label" for="R-expand-f4d9e64283ad96b1e499c21d84fe388c" >
+    <input type="checkbox" id="R-expand-51b7437233bd952b3df2c0e239a4ec0d" aria-controls="R-expandcontent-51b7437233bd952b3df2c0e239a4ec0d" >
+    <label class="expand-label" for="R-expand-51b7437233bd952b3df2c0e239a4ec0d" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Level 2:
     </label>
-    <div id="R-expandcontent-f4d9e64283ad96b1e499c21d84fe388c" class="expand-content">
+    <div id="R-expandcontent-51b7437233bd952b3df2c0e239a4ec0d" class="expand-content">
 
 <u>Raju, Joe, Zia</u> - These are the nodes which are 1 edge away from the root.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-1398fdc9d4eaaa63a42f7909b00401a2" aria-controls="R-expandcontent-1398fdc9d4eaaa63a42f7909b00401a2" >
-    <label class="expand-label" for="R-expand-1398fdc9d4eaaa63a42f7909b00401a2" >
+    <input type="checkbox" id="R-expand-25f28a85ced5639161ca2f3a649d88e5" aria-controls="R-expandcontent-25f28a85ced5639161ca2f3a649d88e5" >
+    <label class="expand-label" for="R-expand-25f28a85ced5639161ca2f3a649d88e5" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Level 3:
     </label>
-    <div id="R-expandcontent-1398fdc9d4eaaa63a42f7909b00401a2" class="expand-content">
+    <div id="R-expandcontent-25f28a85ced5639161ca2f3a649d88e5" class="expand-content">
 
 <u>Uzzi, Bert, Uma</u> - These are the nodes which are 2 edges away from the root.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-81c0e5deacd51fa2d19866fdd2c9b9fb" aria-controls="R-expandcontent-81c0e5deacd51fa2d19866fdd2c9b9fb" >
-    <label class="expand-label" for="R-expand-81c0e5deacd51fa2d19866fdd2c9b9fb" >
+    <input type="checkbox" id="R-expand-4637aa0a42eca24ebc7d80e99b0ac832" aria-controls="R-expandcontent-4637aa0a42eca24ebc7d80e99b0ac832" >
+    <label class="expand-label" for="R-expand-4637aa0a42eca24ebc7d80e99b0ac832" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Level 4:
     </label>
-    <div id="R-expandcontent-81c0e5deacd51fa2d19866fdd2c9b9fb" class="expand-content">
+    <div id="R-expandcontent-4637aa0a42eca24ebc7d80e99b0ac832" class="expand-content">
 
 <u>Bev, Ava, Ang</u> - These are the nodes which are 3 edges away from the root.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-c2b9a2865ec48bed4ceb37da8ca3bc72" aria-controls="R-expandcontent-c2b9a2865ec48bed4ceb37da8ca3bc72" >
-    <label class="expand-label" for="R-expand-c2b9a2865ec48bed4ceb37da8ca3bc72" >
+    <input type="checkbox" id="R-expand-72481442574c584d72c5b84242621eda" aria-controls="R-expandcontent-72481442574c584d72c5b84242621eda" >
+    <label class="expand-label" for="R-expand-72481442574c584d72c5b84242621eda" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Level 5:
     </label>
-    <div id="R-expandcontent-c2b9a2865ec48bed4ceb37da8ca3bc72" class="expand-content">
+    <div id="R-expandcontent-72481442574c584d72c5b84242621eda" class="expand-content">
 
 <u>Isla</u> - This is the only node which is 4 edges away from the root.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-8a9ac148109b991b770828740197d061" aria-controls="R-expandcontent-8a9ac148109b991b770828740197d061" >
-    <label class="expand-label" for="R-expand-8a9ac148109b991b770828740197d061" >
+    <input type="checkbox" id="R-expand-d7e1124bcb4144637c3720b2801a1e32" aria-controls="R-expandcontent-d7e1124bcb4144637c3720b2801a1e32" >
+    <label class="expand-label" for="R-expand-d7e1124bcb4144637c3720b2801a1e32" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Level 6:
     </label>
-    <div id="R-expandcontent-8a9ac148109b991b770828740197d061" class="expand-content">
+    <div id="R-expandcontent-d7e1124bcb4144637c3720b2801a1e32" class="expand-content">
 
 <u>Eoin</u> - This is the only node which is 5 edges away from the root.</div>
 </div></li>
@@ -2329,73 +2329,73 @@ This example would be considered two trees, not a tree with two parts. In this f
 <li>For our family tree example, what nodes have the following depths?
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-95a7a6af5073be7bbfb9fe828197d8fc" aria-controls="R-expandcontent-95a7a6af5073be7bbfb9fe828197d8fc" >
-    <label class="expand-label" for="R-expand-95a7a6af5073be7bbfb9fe828197d8fc" >
+    <input type="checkbox" id="R-expand-f1871251d0102004e161527bd1a3a9ce" aria-controls="R-expandcontent-f1871251d0102004e161527bd1a3a9ce" >
+    <label class="expand-label" for="R-expand-f1871251d0102004e161527bd1a3a9ce" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Depth 0:
     </label>
-    <div id="R-expandcontent-95a7a6af5073be7bbfb9fe828197d8fc" class="expand-content">
+    <div id="R-expandcontent-f1871251d0102004e161527bd1a3a9ce" class="expand-content">
 
 <u>Myra</u> - The root will always be at depth 0.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-e67a0e5cb06aeb67c6762bb4920ca161" aria-controls="R-expandcontent-e67a0e5cb06aeb67c6762bb4920ca161" >
-    <label class="expand-label" for="R-expand-e67a0e5cb06aeb67c6762bb4920ca161" >
+    <input type="checkbox" id="R-expand-800d01e41c7795fcdf72ffebda1e9f1a" aria-controls="R-expandcontent-800d01e41c7795fcdf72ffebda1e9f1a" >
+    <label class="expand-label" for="R-expand-800d01e41c7795fcdf72ffebda1e9f1a" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Depth 1:
     </label>
-    <div id="R-expandcontent-e67a0e5cb06aeb67c6762bb4920ca161" class="expand-content">
+    <div id="R-expandcontent-800d01e41c7795fcdf72ffebda1e9f1a" class="expand-content">
 
 <u>Raju, Joe, Zia</u> - These are the nodes which are 1 edge away from the root.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-be42395ead2a9ce277c76dcd544a410e" aria-controls="R-expandcontent-be42395ead2a9ce277c76dcd544a410e" >
-    <label class="expand-label" for="R-expand-be42395ead2a9ce277c76dcd544a410e" >
+    <input type="checkbox" id="R-expand-5eafbd6bb93227ad6f4335a9cbc275d2" aria-controls="R-expandcontent-5eafbd6bb93227ad6f4335a9cbc275d2" >
+    <label class="expand-label" for="R-expand-5eafbd6bb93227ad6f4335a9cbc275d2" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Depth 2:
     </label>
-    <div id="R-expandcontent-be42395ead2a9ce277c76dcd544a410e" class="expand-content">
+    <div id="R-expandcontent-5eafbd6bb93227ad6f4335a9cbc275d2" class="expand-content">
 
 <u>Uzzi, Bert, Uma</u> - These are the nodes which are 2 edge away from the root.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-837c16530e5ae64496b37e770fecd863" aria-controls="R-expandcontent-837c16530e5ae64496b37e770fecd863" >
-    <label class="expand-label" for="R-expand-837c16530e5ae64496b37e770fecd863" >
+    <input type="checkbox" id="R-expand-e2cb756fd038d0143318d2baf88d2c1a" aria-controls="R-expandcontent-e2cb756fd038d0143318d2baf88d2c1a" >
+    <label class="expand-label" for="R-expand-e2cb756fd038d0143318d2baf88d2c1a" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Depth 3:
     </label>
-    <div id="R-expandcontent-837c16530e5ae64496b37e770fecd863" class="expand-content">
+    <div id="R-expandcontent-e2cb756fd038d0143318d2baf88d2c1a" class="expand-content">
 
 <u>Bev, Ava, Ang</u> - These are the nodes which are 3 edge away from the root.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-98ebdc451b21fd43887b1d2e1c1f4558" aria-controls="R-expandcontent-98ebdc451b21fd43887b1d2e1c1f4558" >
-    <label class="expand-label" for="R-expand-98ebdc451b21fd43887b1d2e1c1f4558" >
+    <input type="checkbox" id="R-expand-2074fce9b812f580e9728071a9f3ef90" aria-controls="R-expandcontent-2074fce9b812f580e9728071a9f3ef90" >
+    <label class="expand-label" for="R-expand-2074fce9b812f580e9728071a9f3ef90" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Depth 4:
     </label>
-    <div id="R-expandcontent-98ebdc451b21fd43887b1d2e1c1f4558" class="expand-content">
+    <div id="R-expandcontent-2074fce9b812f580e9728071a9f3ef90" class="expand-content">
 
 <u>Isla</u> - This is the only node which is 4 edges away from the root.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-7458e5722c71374e87b63770e033dd91" aria-controls="R-expandcontent-7458e5722c71374e87b63770e033dd91" >
-    <label class="expand-label" for="R-expand-7458e5722c71374e87b63770e033dd91" >
+    <input type="checkbox" id="R-expand-b609867b60aaae814844a08cc1a7b415" aria-controls="R-expandcontent-b609867b60aaae814844a08cc1a7b415" >
+    <label class="expand-label" for="R-expand-b609867b60aaae814844a08cc1a7b415" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Depth 5:
     </label>
-    <div id="R-expandcontent-7458e5722c71374e87b63770e033dd91" class="expand-content">
+    <div id="R-expandcontent-b609867b60aaae814844a08cc1a7b415" class="expand-content">
 
 <u>Eoin</u> - This is the only node which is 5 edges away from the root.</div>
 </div></li>
@@ -2406,73 +2406,73 @@ This example would be considered two trees, not a tree with two parts. In this f
 <li>For our family tree example, what nodes have the following heights?
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-b065b932134c631185d0aab4503e6178" aria-controls="R-expandcontent-b065b932134c631185d0aab4503e6178" >
-    <label class="expand-label" for="R-expand-b065b932134c631185d0aab4503e6178" >
+    <input type="checkbox" id="R-expand-ee4ca06602f356112f042428f10a3de1" aria-controls="R-expandcontent-ee4ca06602f356112f042428f10a3de1" >
+    <label class="expand-label" for="R-expand-ee4ca06602f356112f042428f10a3de1" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Height 0:
     </label>
-    <div id="R-expandcontent-b065b932134c631185d0aab4503e6178" class="expand-content">
+    <div id="R-expandcontent-ee4ca06602f356112f042428f10a3de1" class="expand-content">
 
 <u>Raju, Eoin, Ava, Bert, Ang</u> - The leaves always have height 0.</div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-20b0464ff0600d4ef098cdc187b97821" aria-controls="R-expandcontent-20b0464ff0600d4ef098cdc187b97821" >
-    <label class="expand-label" for="R-expand-20b0464ff0600d4ef098cdc187b97821" >
+    <input type="checkbox" id="R-expand-723b352e58033234560cfa6c01c65d87" aria-controls="R-expandcontent-723b352e58033234560cfa6c01c65d87" >
+    <label class="expand-label" for="R-expand-723b352e58033234560cfa6c01c65d87" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Height 1:
     </label>
-    <div id="R-expandcontent-20b0464ff0600d4ef098cdc187b97821" class="expand-content">
+    <div id="R-expandcontent-723b352e58033234560cfa6c01c65d87" class="expand-content">
 
 <u>Isla, Uma</u> - <code>Isla -&gt; Eoin</code>  and <code>Uma -&gt; Ang</code></div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-3a742221f8d6af2e015b8ed52d19690c" aria-controls="R-expandcontent-3a742221f8d6af2e015b8ed52d19690c" >
-    <label class="expand-label" for="R-expand-3a742221f8d6af2e015b8ed52d19690c" >
+    <input type="checkbox" id="R-expand-0a59240244613c9bc740409709366ca5" aria-controls="R-expandcontent-0a59240244613c9bc740409709366ca5" >
+    <label class="expand-label" for="R-expand-0a59240244613c9bc740409709366ca5" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Height 2:
     </label>
-    <div id="R-expandcontent-3a742221f8d6af2e015b8ed52d19690c" class="expand-content">
+    <div id="R-expandcontent-0a59240244613c9bc740409709366ca5" class="expand-content">
 
 <u>Bev, Zia</u> - <code>Bev -&gt; Isla -&gt; Eoin</code> and <code>Zia -&gt; Uma -&gt; Ang</code></div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-637496ff5e12e43333b5721fcf422af8" aria-controls="R-expandcontent-637496ff5e12e43333b5721fcf422af8" >
-    <label class="expand-label" for="R-expand-637496ff5e12e43333b5721fcf422af8" >
+    <input type="checkbox" id="R-expand-20e773d4484bb53156b4a2e2d070b455" aria-controls="R-expandcontent-20e773d4484bb53156b4a2e2d070b455" >
+    <label class="expand-label" for="R-expand-20e773d4484bb53156b4a2e2d070b455" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Height 3:
     </label>
-    <div id="R-expandcontent-637496ff5e12e43333b5721fcf422af8" class="expand-content">
+    <div id="R-expandcontent-20e773d4484bb53156b4a2e2d070b455" class="expand-content">
 
 <u>Uzzi</u> - <code>Uzzi -&gt; Bev -&gt; Isla -&gt; Eoin</code></div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-a00ae08f58f0b6010bed188f79a4a767" aria-controls="R-expandcontent-a00ae08f58f0b6010bed188f79a4a767" >
-    <label class="expand-label" for="R-expand-a00ae08f58f0b6010bed188f79a4a767" >
+    <input type="checkbox" id="R-expand-2e92f536e00ecd5207c135785ac0fb67" aria-controls="R-expandcontent-2e92f536e00ecd5207c135785ac0fb67" >
+    <label class="expand-label" for="R-expand-2e92f536e00ecd5207c135785ac0fb67" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Height 4:
     </label>
-    <div id="R-expandcontent-a00ae08f58f0b6010bed188f79a4a767" class="expand-content">
+    <div id="R-expandcontent-2e92f536e00ecd5207c135785ac0fb67" class="expand-content">
 
 <u>Joe</u> - <code>Joe -&gt; Uzzi -&gt; Bev -&gt; Isla -&gt; Eoin</code></div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-767158751fcc91d9c018dc08283d85ff" aria-controls="R-expandcontent-767158751fcc91d9c018dc08283d85ff" >
-    <label class="expand-label" for="R-expand-767158751fcc91d9c018dc08283d85ff" >
+    <input type="checkbox" id="R-expand-72e7f5c1f90b87dfbc536725022f018b" aria-controls="R-expandcontent-72e7f5c1f90b87dfbc536725022f018b" >
+    <label class="expand-label" for="R-expand-72e7f5c1f90b87dfbc536725022f018b" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         Height 5:
     </label>
-    <div id="R-expandcontent-767158751fcc91d9c018dc08283d85ff" class="expand-content">
+    <div id="R-expandcontent-72e7f5c1f90b87dfbc536725022f018b" class="expand-content">
 
 <u>Myra</u> - <code>Myra -&gt; Joe -&gt; Uzzi -&gt; Bev -&gt; Isla -&gt; Eoin</code></div>
 </div></li>
@@ -2505,8 +2505,8 @@ This example would be considered two trees, not a tree with two parts. In this f
 <a href="https://www.youtube.com/watch?v=Jurg4tZKCwI">YouTube Video</a>
 
 <p>When working with multidimensional data structures, we also need to consider how they would be stored in a linear manner. Remember, pieces of data in computers are linear sequences of binary digits. As a result, we need a standard way of storing trees as a linear structure.</p>
-<p><a href="#R-image-4cfc1a69aa256f750ef88738bafb967a" class="lightbox-link"><img alt="Traversal Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-4cfc1a69aa256f750ef88738bafb967a"><img alt="Traversal Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal.png"></a></p>
+<p><a href="#R-image-cf6733200f6ac73225802e7ba2dc5609" class="lightbox-link"><img alt="Traversal Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-cf6733200f6ac73225802e7ba2dc5609"><img alt="Traversal Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal.png"></a></p>
 <ul>
 <li>
 <p><code>Path</code> - a path is a sequence of nodes and edges, which connect a node with its descendant. We can look at some paths in the tree above:</p>
@@ -2514,25 +2514,25 @@ This example would be considered two trees, not a tree with two parts. In this f
 <li>From <code>Q</code> to <code>O</code>: <code>QRO</code>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-4197b8582aa826c10a4049f69073ed28" aria-controls="R-expandcontent-4197b8582aa826c10a4049f69073ed28" >
-    <label class="expand-label" for="R-expand-4197b8582aa826c10a4049f69073ed28" >
+    <input type="checkbox" id="R-expand-2dc6ed294312d118ec6295a36d728d61" aria-controls="R-expandcontent-2dc6ed294312d118ec6295a36d728d61" >
+    <label class="expand-label" for="R-expand-2dc6ed294312d118ec6295a36d728d61" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         From <code>Q</code> to <code>Y</code>:
     </label>
-    <div id="R-expandcontent-4197b8582aa826c10a4049f69073ed28" class="expand-content">
+    <div id="R-expandcontent-2dc6ed294312d118ec6295a36d728d61" class="expand-content">
 
 <code>QWY</code></div>
 </div>
 
 <div class="expand">
-    <input type="checkbox" id="R-expand-55c54ece3e9ea021044ab57390e57fbe" aria-controls="R-expandcontent-55c54ece3e9ea021044ab57390e57fbe" >
-    <label class="expand-label" for="R-expand-55c54ece3e9ea021044ab57390e57fbe" >
+    <input type="checkbox" id="R-expand-fbb937b75f3e3cfee862eab0c306c13e" aria-controls="R-expandcontent-fbb937b75f3e3cfee862eab0c306c13e" >
+    <label class="expand-label" for="R-expand-fbb937b75f3e3cfee862eab0c306c13e" >
         <i class="fa-fw fas fa-chevron-down"></i>
         <i class="fa-fw fas fa-chevron-right"></i>
         From <code>R</code> to <code>P</code>:
     </label>
-    <div id="R-expandcontent-55c54ece3e9ea021044ab57390e57fbe" class="expand-content">
+    <div id="R-expandcontent-fbb937b75f3e3cfee862eab0c306c13e" class="expand-content">
 
 <code>RP</code></div>
 </div></li>
@@ -2554,8 +2554,8 @@ This example would be considered two trees, not a tree with two parts. In this f
 <li>The <code>Pre</code> refers to the root, meaning the root goes before the children.</li>
 <li>Remember: Root Children</li>
 <li>For the above tree, the preorder traversal could result in: <code>QWYUERIOPTA</code>
-<a href="#R-image-551219e90c7f80c8099c445fb09d40f2" class="lightbox-link"><img alt="Preorder Traversal" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_Preorder.gif" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-551219e90c7f80c8099c445fb09d40f2"><img alt="Preorder Traversal" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_Preorder.gif"></a></li>
+<a href="#R-image-b23c79cb8822fec81eed22fcafd83952" class="lightbox-link"><img alt="Preorder Traversal" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_Preorder.gif" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-b23c79cb8822fec81eed22fcafd83952"><img alt="Preorder Traversal" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_Preorder.gif"></a></li>
 </ul>
 <h2 id="postorder-traversal">Postorder Traversal</h2>
 <ol>
@@ -2569,17 +2569,17 @@ This example would be considered two trees, not a tree with two parts. In this f
 <li>The <code>Post</code> refers to the root, meaning the root goes after the children.</li>
 <li>Remember: Children Root</li>
 <li>For the above tree, the postorder traversal could result in: <code>YUWEIOPRATQ</code>
-<a href="#R-image-7fbf97f902f580da2d27bfd8b2a9828f" class="lightbox-link"><img alt="Postorder Traversal" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_Postorder.gif" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-7fbf97f902f580da2d27bfd8b2a9828f"><img alt="Postorder Traversal" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_Postorder.gif"></a></li>
+<a href="#R-image-88022cf3b67011213601d4ee3e93587a" class="lightbox-link"><img alt="Postorder Traversal" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_Postorder.gif" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-88022cf3b67011213601d4ee3e93587a"><img alt="Postorder Traversal" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_Postorder.gif"></a></li>
 </ul>
 <hr>
 <p>When we talk about traversals for general trees we have used the phrase &rsquo;the traversal <em>could</em> result in&rsquo;. We would like to expand on why &lsquo;could&rsquo; is used here. Each of these general trees are the same but their traversals could be different. The key concept in this is that for a general tree, the children are an unordered set of nodes; they do not have a defined or fixed order. The relationships that are fixed are the parent/child relationships.
-<a href="#R-image-6910acefde8b6472a31a97462b9f7efc" class="lightbox-link"><img alt="Traversal Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-6910acefde8b6472a31a97462b9f7efc"><img alt="Traversal Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal.png"></a>
-<a href="#R-image-604c90f589d5ff716ad20571997e253e" class="lightbox-link"><img alt="Traversal Tree1" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal1.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-604c90f589d5ff716ad20571997e253e"><img alt="Traversal Tree1" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal1.png"></a>
-<a href="#R-image-5bdc4b240b543a8a3eb3f61d8a977ddd" class="lightbox-link"><img alt="Traversal Tree2" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal2.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-5bdc4b240b543a8a3eb3f61d8a977ddd"><img alt="Traversal Tree2" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal2.png"></a></p>
+<a href="#R-image-d868697255b3c8f055b36203bcc9c367" class="lightbox-link"><img alt="Traversal Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-d868697255b3c8f055b36203bcc9c367"><img alt="Traversal Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal.png"></a>
+<a href="#R-image-d10fae9e85ee63a7c1b11113941f0079" class="lightbox-link"><img alt="Traversal Tree1" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal1.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-d10fae9e85ee63a7c1b11113941f0079"><img alt="Traversal Tree1" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal1.png"></a>
+<a href="#R-image-d9c473c9e9de295914ef5a17da78259d" class="lightbox-link"><img alt="Traversal Tree2" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal2.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-d9c473c9e9de295914ef5a17da78259d"><img alt="Traversal Tree2" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/3Tree_Traversal2.png"></a></p>
 <table>
 <thead>
 <tr>
@@ -2626,8 +2626,8 @@ This example would be considered two trees, not a tree with two parts. In this f
 
 <a href="https://www.youtube.com/watch?v=FugxsgsFu9I">YouTube Video</a>
 
-<p><a href="#R-image-b294154d25ca567f44466f6aaebc35c1" class="lightbox-link"><img alt="Binary Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Tree_Binary.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-b294154d25ca567f44466f6aaebc35c1"><img alt="Binary Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Tree_Binary.png"></a></p>
+<p><a href="#R-image-0ec1878b01087894ac2f28544ee49de3" class="lightbox-link"><img alt="Binary Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Tree_Binary.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-0ec1878b01087894ac2f28544ee49de3"><img alt="Binary Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Tree_Binary.png"></a></p>
 <p>A binary tree is a type of tree with some special conditions. First, it must follow the guidelines of being a tree:</p>
 <ul>
 <li>There must be single root,</li>
@@ -2667,24 +2667,24 @@ This example would be considered two trees, not a tree with two parts. In this f
 <a href="https://www.youtube.com/watch?v=8uSNprLBCpE">YouTube Video</a>
 
 <h2 id="valid-binary-trees">Valid Binary Trees</h2>
-<p><a href="#R-image-cdb937a7d7fed2e0654506936eda6c88" class="lightbox-link"><img alt="Single Node" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_Single.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-cdb937a7d7fed2e0654506936eda6c88"><img alt="Single Node" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_Single.png"></a></p>
+<p><a href="#R-image-bc537e3660f2641f5e10d44427937200" class="lightbox-link"><img alt="Single Node" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_Single.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-bc537e3660f2641f5e10d44427937200"><img alt="Single Node" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_Single.png"></a></p>
 <p>This is a valid binary tree. We have a single node, the root, with no children. As with general trees, binary trees are built recursively. Thus, each node and its child(ren) are trees themselves.</p>
-<p><a href="#R-image-8984e455fce51cf7958a4dcec785baf4" class="lightbox-link"><img alt="Unbalanced" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_UnBal.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-8984e455fce51cf7958a4dcec785baf4"><img alt="Unbalanced" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_UnBal.png"></a></p>
+<p><a href="#R-image-993c986c9829db46c8545d3d357bdd97" class="lightbox-link"><img alt="Unbalanced" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_UnBal.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-993c986c9829db46c8545d3d357bdd97"><img alt="Unbalanced" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_UnBal.png"></a></p>
 <p>This is also a valid binary tree. All of the left children are less than their parent. The node with item &lsquo;10&rsquo; is also in the correct position as it is less than 12, 13, and 14 but greater than 9.</p>
-<p><a href="#R-image-4d244de3770add55d9ebfa4d02f8d75d" class="lightbox-link"><img alt="Balanced" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_Bal.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-4d244de3770add55d9ebfa4d02f8d75d"><img alt="Balanced" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_Bal.png"></a></p>
+<p><a href="#R-image-e93d96fe1713d3c255112c6366102e0f" class="lightbox-link"><img alt="Balanced" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_Bal.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-e93d96fe1713d3c255112c6366102e0f"><img alt="Balanced" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_Bal.png"></a></p>
 <p>We have the same nodes but our root is now 12 whereas before it was 14. This is also a valid binary tree.</p>
-<p><a href="#R-image-78279130b3e996cbb7f347e6728766a0" class="lightbox-link"><img alt="Alphabet Binary Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_Alpha.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-78279130b3e996cbb7f347e6728766a0"><img alt="Alphabet Binary Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_Alpha.png"></a></p>
+<p><a href="#R-image-6d51858ad7dd7dd0f1ff4c8ca4550a56" class="lightbox-link"><img alt="Alphabet Binary Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_Alpha.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-6d51858ad7dd7dd0f1ff4c8ca4550a56"><img alt="Alphabet Binary Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_Alpha.png"></a></p>
 <p>Here we have an example of a binary tree with alphabetical items. As long as we have items which have a predefined order, we can organize them using a binary tree.</p>
 <h2 id="invalid-binary-trees">Invalid Binary Trees</h2>
-<p><a href="#R-image-4684f1fcad08dd17705b424eed1717e7" class="lightbox-link"><img alt="Alphabet Non-Binary Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_NOTAlpha.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-4684f1fcad08dd17705b424eed1717e7"><img alt="Alphabet Non-Binary Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_NOTAlpha.png"></a></p>
+<p><a href="#R-image-a7e398a3a0555839d1641fe0b5e04948" class="lightbox-link"><img alt="Alphabet Non-Binary Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_NOTAlpha.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-a7e398a3a0555839d1641fe0b5e04948"><img alt="Alphabet Non-Binary Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_NOTAlpha.png"></a></p>
 <p>We may be inclined to say that this is a binary tree: each node has 0, 1, or 2 children and amongst children and parent nodes, the left child is smaller than the parent and the right child is greater than the parent. However, in binary trees, all of the nodes in the left tree must be smaller than the root and all of the nodes in the right tree must be larger than the root. In this tree, <code>D</code> is out of place. Node <code>D</code> is less than node <code>T</code> but it is also less than node <code>Q</code>. Thus, node <code>D</code> must be on the right of node <code>Q</code>.</p>
-<p><a href="#R-image-bbee6faf7237769def02032b12b05a36" class="lightbox-link"><img alt="Too Many Children" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_ManyChildren.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-bbee6faf7237769def02032b12b05a36"><img alt="Too Many Children" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_ManyChildren.png"></a></p>
+<p><a href="#R-image-dcfb8a89250463308edf3d7fa13300fb" class="lightbox-link"><img alt="Too Many Children" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_ManyChildren.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-dcfb8a89250463308edf3d7fa13300fb"><img alt="Too Many Children" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_ManyChildren.png"></a></p>
 <p>In this case, we do not have a binary tree. This does fit all of the criteria for being a tree but not the criteria for a binary tree. Nodes in binary trees can have at most 2 children. Node <code>30</code> has three children.</p>
 
             <footer class="footline">
@@ -2750,14 +2750,14 @@ This example would be considered two trees, not a tree with two parts. In this f
 </li>
 </ul>
 <p>Let&rsquo;s practice traversals on the following binary tree.</p>
-<p><a href="#R-image-85e996633ee4a5cdae28a702052a6e7f" class="lightbox-link"><img alt="Traversal Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_Traversal.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-85e996633ee4a5cdae28a702052a6e7f"><img alt="Traversal Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_Traversal.png"></a></p>
+<p><a href="#R-image-511ed01f7032dccaeae944feecb3b6b8" class="lightbox-link"><img alt="Traversal Tree" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_Traversal.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-511ed01f7032dccaeae944feecb3b6b8"><img alt="Traversal Tree" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_Traversal.png"></a></p>
 <h2 id="preorder-traversal">Preorder Traversal</h2>
-<p><a href="#R-image-3ab8999c10c36b22b787f1deaded9f84" class="lightbox-link"><img alt="Preorder" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_Pre.gif" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-3ab8999c10c36b22b787f1deaded9f84"><img alt="Preorder" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_Pre.gif"></a></p>
+<p><a href="#R-image-fd147ec04ca73232a427749d3c135785" class="lightbox-link"><img alt="Preorder" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_Pre.gif" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-fd147ec04ca73232a427749d3c135785"><img alt="Preorder" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_Pre.gif"></a></p>
 <h2 id="postorder-traversal">Postorder Traversal</h2>
-<p><a href="#R-image-26e54e36368ae0db5036ba9f34ac6a7d" class="lightbox-link"><img alt="Postorder" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_Post.gif" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-26e54e36368ae0db5036ba9f34ac6a7d"><img alt="Postorder" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_Post.gif"></a></p>
+<p><a href="#R-image-d4aaf70dd09bc7d5812c0c0f600d37e3" class="lightbox-link"><img alt="Postorder" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_Post.gif" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-d4aaf70dd09bc7d5812c0c0f600d37e3"><img alt="Postorder" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_Post.gif"></a></p>
 
             <footer class="footline">
               
@@ -2792,8 +2792,8 @@ This example would be considered two trees, not a tree with two parts. In this f
 </ul>
 </li>
 </ul>
-<p><a href="#R-image-de694175d67eb9de5313f4d3a837fa8a" class="lightbox-link"><img alt="In-order" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_In.gif" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-de694175d67eb9de5313f4d3a837fa8a"><img alt="In-order" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_In.gif"></a></p>
+<p><a href="#R-image-5e02e360af28717d37345cceab09a3ee" class="lightbox-link"><img alt="In-order" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_In.gif" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-5e02e360af28717d37345cceab09a3ee"><img alt="In-order" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_In.gif"></a></p>
 
             <footer class="footline">
               
@@ -2811,11 +2811,11 @@ This example would be considered two trees, not a tree with two parts. In this f
 
 <h1 id="balance">Balance</h1>
 
-<p><a href="#R-image-907911eb6e9b3629f1f0365db51c3271" class="lightbox-link"><img alt="Unbalanced" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_UnBal.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-907911eb6e9b3629f1f0365db51c3271"><img alt="Unbalanced" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_UnBal.png"></a></p>
+<p><a href="#R-image-40c18250dc065aa483977b1488caca78" class="lightbox-link"><img alt="Unbalanced" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_UnBal.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-40c18250dc065aa483977b1488caca78"><img alt="Unbalanced" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_UnBal.png"></a></p>
 <p>While this is a valid binary tree, it is not balanced. Let&rsquo;s look at the following tree.</p>
-<p><a href="#R-image-998050a1100b82cfb8f7d38a6725dd07" class="lightbox-link"><img alt="Balanced" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_Bal.png" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-998050a1100b82cfb8f7d38a6725dd07"><img alt="Balanced" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_Bal.png"></a></p>
+<p><a href="#R-image-9f4b67a187129f503b0e8cd27bbffb86" class="lightbox-link"><img alt="Balanced" class="border lazy lightbox noshadow figure-image" loading="lazy" src="/cc310/images/14/4Binary_Bal.png" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-9f4b67a187129f503b0e8cd27bbffb86"><img alt="Balanced" class="border lazy lightbox noshadow lightbox-image" loading="lazy" src="/cc310/images/14/4Binary_Bal.png"></a></p>
 <p>We have the same nodes but our root is now 12 whereas before it was 14. This is a valid binary tree. We call this a <code>balanced</code> binary tree. A balanced binary tree looks visually even amongst the left and right trees in terms of number of nodes.</p>
 <p><strong>Note:</strong> Balancing is not necessary for a valid binary tree. It is, however, important in terms of time efficiency to have a balanced tree. For example, the number of actions when inserting an element is about the same as the number of levels in the tree. If we tried to add the value 11 into the unbalanced tree, we would traverse 5 nodes. If we tried to add the value 11 in to the balanced tree, we would traverse just 3 nodes.</p>
 <p>We believe that balancing binary trees is out of the scope of this course. If you are interested in how we might balance a tree, feel free to check out these videos by Dr. Joshua Weese.</p>
@@ -2911,8 +2911,8 @@ This example would be considered two trees, not a tree with two parts. In this f
   
     
     </div>
-    <script src="/cc310/js/clipboard.min.js?1737134928" defer></script>
-    <script src="/cc310/js/perfect-scrollbar.min.js?1737134928" defer></script>
-    <script src="/cc310/js/theme.js?1737134928" defer></script>
+    <script src="/cc310/js/clipboard.min.js?1787554072" defer></script>
+    <script src="/cc310/js/perfect-scrollbar.min.js?1787554072" defer></script>
+    <script src="/cc310/js/theme.js?1787554072" defer></script>
   </body>
 </html>
